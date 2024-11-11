@@ -12,8 +12,10 @@ This wiki will be home to all guides and information that we have researched. An
 * Ask before deleting. Once again, this wiki being open allows for you to easily delete each other's info, but make sure that you ask before entirely wiping information off a wiki page. 
 * Make sure to paraphrase. Normal writing rules still apply, so make sure you change up what you are saying instead of plagiarizing directly. However, if you absolutely MUST say something word for word, please put it in quotes.
 * Don't add anything hateful. Of course, if it's a joke between friends it's fine (if you have an issue take it up with me in person), but if something is clearly being mean to someone I will remove it.
+* Don't edit this homepage without explicit permission from me or another admin. 
 
 Failure to comply with rules (after multiple warnings in person dw) will result in temporary "Read Only" access, to the wiki.
 
+### Proper Citation Techniques (W.I.P)
 
-Oh, and don't edit this file unless ur an admin.
+Citation is pretty annoying, but it's still a good way to fact check and expand on answers. 
