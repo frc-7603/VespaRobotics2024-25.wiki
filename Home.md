@@ -18,4 +18,6 @@ Failure to comply with rules (after multiple warnings in person dw) will result 
 
 ### Proper Citation Techniques (W.I.P)
 
-Citation is pretty annoying, but it's still a good way to fact check and expand on answers. 
+Citation is pretty annoying, but it's still a good way to fact check and expand on answers. Here's a guide on how to do it on this repository, so you can be of the utmost help to our wiki team. 
+
+Method 1:
