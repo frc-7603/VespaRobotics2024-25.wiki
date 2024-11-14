@@ -8,5 +8,20 @@ Inside Vespa Robotics, we would use 3D tracking, instead of 2D, according to the
 
 AprilTags have been in development since 2011, and have been refined over the years to increase the robustness and speed of detection.
 
+
+# 3D Alignment
+A more advanced usage of AprilTags is to use their corner locations to help perform [pose estimation](https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-pose-estimation).
+
+Each image is searched for AprilTags using the algorithm described on this page. Using assumptions about how the camera’s lense distorts the 3d world onto the 2d array of pixels in the camera, an estimate of the camera’s position relative to the tag is calculated. A good camera calibration is required for the assumptions about its lens behavior to be accurate.
+
+The tag’s ID is also decoded. from the image. Given each tag’s ID, the position of the tag on the field can be looked up.
+
+Knowing the position of the tag on the field, and the position of the camera relative to the tag, the 3D geometry classes can be used to estimate the position of the camera on the field.
+
+If the camera’s position on the robot is known, the robot’s position on the field can also be estimated.
+
+These estimates can be incorporated into the WPILib pose estimation classes.
+
+
 Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
