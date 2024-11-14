@@ -1,8 +1,8 @@
-AprilTags are a system of visual tags developed by researchers at the University of Michigan to provide low overhead, high accuracy localization for many different applications.
+"AprilTags are a system of visual tags developed by researchers at the University of Michigan to provide low overhead, high accuracy localization for many different applications."
 
-In the context of FRC, AprilTags are useful for helping your robot know where it is at on the field, so it can align itself to some goal position.
+AprilTags are useful for helping the robot know where it on the field, so it can align itself to the wanted position.
 
-AprilTags are conceptually similar to QR Codes, in that they are a type of two-dimensional bar code. However, they are designed to encode far smaller data payloads (between 4 and 12 bits), allowing them to be detected more robustly and from longer ranges. Further, they are designed for high localization accuracy— you can compute the precise 3D position of the AprilTag with respect to the camera.
+AprilTags are similar to QR Codes, in that they are a type of two-dimensional bar code. However, they are designed to encode far smaller data payloads (between 4 and 12 bits), allowing them to be detected more robustly and from longer ranges. Further, they are designed for high localization accuracy— you can compute the precise 3D position of the AprilTag with respect to the camera.
 
 ARToolkit is very similar in objective to AprilTags, though as our technical papers show, AprilTag outperforms ARToolkit in terms of detection rates and accuracy.
 
