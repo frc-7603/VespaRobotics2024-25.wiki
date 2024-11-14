@@ -6,16 +6,9 @@ AprilTags are conceptually similar to QR Codes, in that they are a type of two-d
 
 ARToolkit is very similar in objective to AprilTags, though as our technical papers show, AprilTag outperforms ARToolkit in terms of detection rates and accuracy.
 
+Inside Vespa Robotics, we would use 3D tracking, instead of 2D, according to the AprilTags lesson we had.
+
 AprilTags have been in development since 2011, and have been refined over the years to increase the robustness and speed of detection.
-
-
-# 3D Alignment
-
-
-
-
-
-
 
 Additional information about the tag system and its creators [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 
