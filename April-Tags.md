@@ -6,9 +6,13 @@ AprilTags are conceptually similar to QR Codes, in that they are a type of two-d
 
 ARToolkit is very similar in objective to AprilTags, though as our technical papers show, AprilTag outperforms ARToolkit in terms of detection rates and accuracy.
 
-
-
 AprilTags have been in development since 2011, and have been refined over the years to increase the robustness and speed of detection.
+
+
+#3D Alignment
+
+
+
 
 
 
