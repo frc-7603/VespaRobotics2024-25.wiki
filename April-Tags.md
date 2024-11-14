@@ -9,7 +9,7 @@ ARToolkit is very similar in objective to AprilTags, though as our technical pap
 AprilTags have been in development since 2011, and have been refined over the years to increase the robustness and speed of detection.
 
 
-#3D Alignment
+# 3D Alignment
 
 
 
