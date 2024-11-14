@@ -42,7 +42,7 @@ We can determine the correct position:
 
 ## How It Works: (Short Summary)
 1. The system captures images using a camera.
-2. The detection algorithm searches for the characteristic square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 3. based on the known tag size and camera parameters.
+2. The detection algorithm searches for the square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 3. based on the known tag size and camera parameters.
 
 ### Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
