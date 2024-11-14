@@ -46,3 +46,4 @@ We can determine the correct position:
 
 ### Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
+[PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/apriltag-pipelines/3D-tracking.html)
