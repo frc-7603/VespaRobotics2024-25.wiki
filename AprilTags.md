@@ -25,7 +25,7 @@ If the camera’s position on the robot is known, the robot’s position on the 
 
 These estimates can be incorporated into the WPILib pose estimation classes. AprilTags by allowing 3D pose estimation, which includes both the position and orientation of the tag in 3D space.
 
-### How It Works: (Short Summary)
+## How It Works: (Short Summary)
 1. The system captures images using a camera.
 2. The detection algorithm searches for the characteristic square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 3. based on the known tag size and camera parameters.
 
