@@ -25,7 +25,5 @@ If the camera’s position on the robot is known, the robot’s position on the 
 
 These estimates can be incorporated into the WPILib pose estimation classes.
 
-# April Tags
-
 ## Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
