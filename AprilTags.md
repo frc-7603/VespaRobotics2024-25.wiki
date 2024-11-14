@@ -25,11 +25,24 @@ If the camera’s position on the robot is known, the robot’s position on the 
 
 These estimates can be incorporated into the WPILib pose estimation classes. AprilTags by allowing 3D pose estimation, which includes both the position and orientation of the tag in 3D space.
 
+
+
+# 2D to 3D Ambiguity
+
+"The process of translating the four known corners of the target in the image (two-dimensional) into a real-world position relative to the camera (three-dimensional) is inherently ambiguous. That is to say, there are multiple real-world positions that result in the target corners ending up in the same spot in the camera image."
+
+Humans often use lighting or background objects to determine an object's location and orientation. Though in a similar fashion,  computers may often get tricked due to an object's similar looking orientation. Ex. A 2d image rotated 20 degrees up and a 2d image rotated 20 degrees down looks the same.
+
+We can determine the correct position:
+- Use the odometry history to pick position relative to the last position.
+- "Reject poses which are very unlikely (ex: outside the field perimeter, or up in the air)".
+- "Ignore pose estimates which are very close together (and hard to differentiate)".
+- Use multiple cameras to estimate position.
+- Look at multiple targets to estimate location.
+
 ## How It Works: (Short Summary)
 1. The system captures images using a camera.
 2. The detection algorithm searches for the characteristic square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 3. based on the known tag size and camera parameters.
 
 ### Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
-
-### USE PHOTO VISION [docs.photonvision.org](https://docs.photonvision.org/en/v2025.0.0-beta-1/)
