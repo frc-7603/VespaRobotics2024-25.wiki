@@ -31,3 +31,5 @@ These estimates can be incorporated into the WPILib pose estimation classes. Apr
 
 ### Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
+
+### USE PHOTO VISION [docs.photonvision.org](https://docs.photonvision.org/en/v2025.0.0-beta-1/)
