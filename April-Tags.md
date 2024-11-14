@@ -10,9 +10,8 @@ AprilTags have been in development since 2011, and have been refined over the ye
 
 
 # 3D Alignment
-A more advanced usage of AprilTags is to use their corner locations to help perform [pose estimation](https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-pose-estimation).
 
-Each image is searched for AprilTags using the algorithm described on this page. Using assumptions about how the camera’s lense distorts the 3d world onto the 2d array of pixels in the camera, an estimate of the camera’s position relative to the tag is calculated. A good camera calibration is required for the assumptions about its lens behavior to be accurate.
+"Each image is searched for AprilTags using the algorithm described on this page. Using assumptions about how the camera’s lense distorts the 3d world onto the 2d array of pixels in the camera, an estimate of the camera’s position relative to the tag is calculated. A good camera calibration is required for the assumptions about its lens behavior to be accurate."
 
 The tag’s ID is also decoded. from the image. Given each tag’s ID, the position of the tag on the field can be looked up.
 
