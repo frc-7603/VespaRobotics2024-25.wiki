@@ -23,7 +23,7 @@ Knowing the position of the tag on the field, and the position of the camera rel
 
 If the camera’s position on the robot is known, the robot’s position on the field can also be estimated.
 
-These estimates can be incorporated into the WPILib pose estimation classes.
+These estimates can be incorporated into the WPILib pose estimation classes. AprilTags by allowing 3D pose estimation, which includes both the position and orientation of the tag in 3D space.
 
 
 ### Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
