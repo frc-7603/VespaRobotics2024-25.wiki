@@ -1,10 +1,9 @@
-# VictorSPX Motors (WIP)
-
+# About
 In our robot, we use only the VictorSPX motor controller to control the motors, which is used primarily for the wheels. Knowledge about the hardware itself is not expressly required for programming the motors and controlling them.
 
 **Information here may be a bit experimental (except Phoenix 5 speed), so be cautious when using information from this page. I AM NOT RESPONSIBLE FOR THE ROBOT IMPLODING.**
 
-## Defining a motor (Phoenix 5, may be deprecated)
+# Defining a motor (Phoenix 5, may be deprecated)
 
 Import these classes first from the com.ctre.phoenix.motorcontrol package (make sure you have imported _both_ the Phoenix5 and Phoenix6 vendordeps):
 
@@ -21,7 +20,7 @@ VictorSPX motor = new VictorSPX(int device_number);
 
 You will usually have to define 4, 2 for left and 2 for right motors. Name your variables accordingly, and make them accessible to all methods within the "Robot" class (eg. Use private keyword).
 
-## Defining a motor (No Phoenix 5, **UNTESTED**)
+# Defining a motor (No Phoenix 5, **UNTESTED**)
 
 Import the PWMVictorSPX class from the edu.wpi.first.wpilibj.motorcontrol.PWMVictorSPX package:
 ```java
@@ -40,15 +39,20 @@ PWMVictorSPX motor = new PWMVictorSPX(int channelnumber);
 
 Both classes have a .set() method. The .set() method can set the speed as a percent, from -1 (reverse, 100%) to 1 (forward, 100%). 0 will stop the motor. 
 
-### Phoenix 5
+## Phoenix 5
 
 With Phoenix 5's version, .set() accepts 2 arguments: The control mode and the percent. You usually want to use ControlMode.PercentOutput.
 
 ```java
 motor.set(ControlMode.PercentOutput, double speed);
 ```
+You can also get the current speed by using the .getMotorOutputPercent() method, and it is returned as a double.
 
-### PWMVictorSPX
+```java
+double currentspeed = motor.getMotorOutputPercent();
+```
+
+## PWMVictorSPX
 
 With the PWMVictorSPX class, .set() simply accepts it directly.
 
@@ -56,19 +60,19 @@ With the PWMVictorSPX class, .set() simply accepts it directly.
 motor.set(speed);
 ```
 
-You can also get the current speed by using the .get() method, as a double.
+You can also get the current speed by using the .get() method, and it is returned as a double.
 
 ```java
-motor.get();
+double currentspeed = motor.get();
 ```
 
-### **IMPORTANT INFORMATION**
+## **IMPORTANT INFORMATION**
 
 With both, you **must** make the left/right speed **negative** of the other speed. This is because **without** it, the robot can **implode** on itself. Usually, you make the right motor speed inverse of the left motor speed.
 
-## Other Useful Methods (Phoenix 5, **EXPERIMENTAL, UNTESTED**)
+# Other Useful Methods (Phoenix 5, **EXPERIMENTAL, UNTESTED**)
 
-### Inversion
+## Inversion
 
 ```java
 motor.setInverted(boolean invertedornot);
@@ -77,12 +81,12 @@ motor.setInverted(boolean invertedornot);
 Should invert the direction of the motor.
 
 ```java
-motor.getInverted();
+boolean invertedstate = motor.getInverted();
 ```
 
 Gets the state of the inversion.
 
-## Have the same output as another motor
+# Have the same output as another motor
 
 ```java
 motor.follow(othermotor);
@@ -90,9 +94,9 @@ motor.follow(othermotor);
 
 Make the motor have the same output (speed) as another motor. Useful for synchronizing left and right motors.
 
-## Other Useful Methods (PWMVictorSPX, **EXPERIMENTAL, UNTESTED**)
+# Other Useful Methods (PWMVictorSPX, **EXPERIMENTAL, UNTESTED**)
 
-### Inversion
+## Inversion
 
 ```java
 motor.setInverted(boolean invertedornot);
@@ -101,12 +105,12 @@ motor.setInverted(boolean invertedornot);
 Should invert the direction of the motor.
 
 ```java
-motor.getInverted();
+boolean invertedstate = motor.getInverted();
 ```
 
 Gets the state of the inversion.
 
-## Have the same output as another motor
+# Have the same output as another motor
 
 ```java
 motor.addFollower(othermotor);
@@ -114,15 +118,15 @@ motor.addFollower(othermotor);
 
 Make the motor have the same output (speed) as another motor. Useful for synchronizing left and right motors.
 
-### Disable motor
+## Disable motor (**VERY EXPERIMENTAL AND UNTESTED**)
 
 ```java
 motor.disable();
 ```
 
-Disables the motor. It is currently unknown how to reenable it.
+Disables the motor. It is currently unknown how to reenable it, as no method was defined in the official documentation. .set() could potentially reenable it, but testing is required.
 
-### Stop motor
+## Stop motor (**VERY EXPERIMENTAL AND UNTESTED**)
 
 ```java
 motor.stop();
@@ -130,7 +134,7 @@ motor.stop();
 
 Stops the motor. Could potentially be started again by using .set().
 
-## Sources
+# Sources
 
 https://store.ctr-electronics.com/products/victor-spx
 
