@@ -1,6 +1,8 @@
 # About
 In our robot, we use only the VictorSPX motor controller to control the motors, which is used primarily for the wheels. Knowledge about the hardware itself is not expressly required for programming the motors and controlling them.
 
+**This wiki page is a WIP!**
+
 **Information here may be a bit experimental (except Phoenix 5 speed), so be cautious when using information from this page. I AM NOT RESPONSIBLE FOR THE ROBOT IMPLODING.**
 
 # Defining a motor (Phoenix 5, may be deprecated)
