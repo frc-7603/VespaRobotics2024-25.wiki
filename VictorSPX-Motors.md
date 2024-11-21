@@ -40,9 +40,9 @@ You can also get the current speed by using the .get() method, as a double.
 
 `motor.get();`
 
-### IMPORTANT INFORMATION
+### **IMPORTANT INFORMATION**
 
-With both, you **must** make the left/right speed **negative** of the other speed. This is because **without** it, the robot can **implode** on itself.
+With both, you **must** make the left/right speed **negative** of the other speed. This is because **without** it, the robot can **implode** on itself. Usually, you make the right motor speed inverse of the left motor speed.
 
 ## Other Useful Methods (Phoenix 5)
 
