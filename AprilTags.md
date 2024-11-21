@@ -9,6 +9,7 @@ Inside Vespa Robotics, we would use 3D tracking, instead of 2D, according to the
 AprilTags have been in development since 2011, and have been refined over the years to increase the robustness and speed of detection.
 
 Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
+
 [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
 
 
