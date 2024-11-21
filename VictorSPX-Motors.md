@@ -89,7 +89,7 @@ boolean invertedstate = motor.getInverted();
 
 Gets the state of the inversion.
 
-# Have the same output as another motor
+## Have the same output as another motor
 
 ```java
 motor.follow(othermotor);
@@ -113,7 +113,7 @@ boolean invertedstate = motor.getInverted();
 
 Gets the state of the inversion.
 
-# Have the same output as another motor
+## Have the same output as another motor
 
 ```java
 motor.addFollower(othermotor);
