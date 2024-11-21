@@ -18,7 +18,7 @@ public static Joystick mainJoystick = new Joystick(0);
 
 The number inside is the port number. In our case, it is port 0.
 
-## Using a joystick
+## Using/Interfacing with a Joystick
 
 ### Getting directions in which it has been pushed
 
@@ -29,6 +29,17 @@ To get the directions, simply use the .getRawAxis() method with the axis number.
 double yaxis = mainJoystick.getRawAxis(0);
 // X-Axis: Side to side
 double xaxis = mainJoystick.getRawAxis(1); 
+```
+
+Alternatively, you can use the .getX() and .getY() methods (returns esentially the same stuff). There is also a .getZ() method, but is is unknown what axis this is at the moment (this is here for documentation purposes).
+
+```java
+// Y-Axis: Forwards and Backwards
+double yaxis = mainJoystick.getY();
+// X-Axis: Side to side
+double xaxis = mainJoystick.getX(); 
+// Z-Axis: Unknown
+double zaxis = mainJoystick.getZ();
 ```
 
 The y-axis is forwards and backwards, while the x-axis is sideways (robot turning). Negative y-axis is backwards, Negative x-axis is left. This is similar to a standard cartesian plane ("graph"). The values are percent values of how much the joystick is moved towards the edge. This could theroretically be plugged directly into the motors (as the format is the same), however, it is best to set a dead spot due to drift. 
@@ -55,4 +66,14 @@ To get whether or not a button is pressed, use the .getRawButtonPressed() method
 boolean buttonPressed = mainJoystick.getRawButtonPressed(int buttonnumber);
 ```
 
-The button numbers are labeled directly on the joystick. This can be used within an if statement (eg. If you want an emergency stop, you can check for a specific button being pressed).
+The button numbers are labeled directly on the joystick. This can be used within an if statement (eg. If you want an emergency stop, you can check for a specific button being pressed). If the button is pressed, the value is true.
+
+As well, there are also 3 regular buttons, the top button (on top of the joystick), the trigger button (unknown location at the moment), and the bumper button (perhaps on the sides of the joystick, as in "bumper" of a car). The corresponding methods are getTop(), getTrigger(), and getBumper() respectively.
+
+They all return booleans in a similar manner to .getRawButtonPressed().
+
+```java
+boolean topButtonPressed = mainJoystick.getTop();
+boolean triggerButtonPressed = mainJoystick.getTrigger();
+boolean bumperButtonPressed = mainJoystick.getBumper();
+```
