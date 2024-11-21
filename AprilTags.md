@@ -53,7 +53,7 @@ https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-js
 # Getting Target Data
 .
 ## What is a PhotonCamera?
-PhotonCamera is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
+`PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
 
 
 Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
