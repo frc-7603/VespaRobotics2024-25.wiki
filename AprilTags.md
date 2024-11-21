@@ -52,6 +52,11 @@ Paste the following URL into the box that pops up:
 
 https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json
 
+# Getting Target Data
+
+## What is a PhotonCamera?
+"PhotonCamera is a class in PhotonLib that allows a user to interact with one camera that is connected to hardware that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and a wealth of other information."
+
 Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 Link to [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
 
