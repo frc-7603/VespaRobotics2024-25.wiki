@@ -1,8 +1,10 @@
-# Joystick Interface (WIP)
+# About
 
 The joystick is a USB joystick which has many buttons which can be mapped in code. It is usually connected to the computer with DriverStation, and controls the robot remotely over its network.
 
-## Defining a joystick
+**This wiki page is a WIP!**
+
+# Defining a joystick
 
 Firstly, import the joystick class from the edu.wpi.first.wpilibj package.
 
@@ -18,9 +20,9 @@ public static Joystick mainJoystick = new Joystick(0);
 
 The number inside is the port number. In our case, it is port 0.
 
-## Using/Interfacing with a Joystick
+# Using/Interfacing with a Joystick
 
-### Getting directions in which it has been pushed
+## Getting directions in which it has been pushed
 
 To get the directions, simply use the .getRawAxis() method with the axis number. Axis 0 is y, axis 1 is x.
 
@@ -58,7 +60,7 @@ if (xaxis > -0.1 && xaxis < 0.1){
 }
 ```
 
-### Getting button press events
+## Getting button press events
 
 To get whether or not a button is pressed, use the .getRawButtonPressed() method with the button number.
 
