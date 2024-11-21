@@ -80,7 +80,8 @@ With both, you **must** make the left/right speed **negative** of the other spee
 motor.setInverted(boolean invertedornot);
 ```
 
-Should invert the direction of the motor.
+Should invert the direction of the motor (if inverted, a positive value should make it go backwards, and a negative value should make it go forwards).
+
 
 ```java
 boolean invertedstate = motor.getInverted();
@@ -104,7 +105,7 @@ Make the motor have the same output (speed) as another motor. Useful for synchro
 motor.setInverted(boolean invertedornot);
 ```
 
-Should invert the direction of the motor.
+Should invert the direction of the motor (if inverted, a positive value should make it go backwards, and a negative value should make it go forwards).
 
 ```java
 boolean invertedstate = motor.getInverted();
