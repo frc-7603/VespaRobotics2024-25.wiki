@@ -16,7 +16,7 @@ Some examples may include:
 
 Libraries usually need to be imported, usually via downloading, which can get pretty messy depending on how you manage your data (terminal based or gui, either might have issues). That's why WPILIB has a built-in download tool which downloads whichever libraries you need, given the link. 
 
-## Process (WIP)
+## Process
 
 Libraries can be downloaded by doing the following things:
 
