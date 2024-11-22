@@ -24,3 +24,26 @@ Libraries can be downloaded by doing the following things:
 
 ![image](https://github.com/user-attachments/assets/95260b72-1d59-47ef-bf21-da4a4c582f29)
 
+2. Look for "WPILIB: Manage vendor libraries". If it isn't there, type it out in the box above.
+
+![image](https://github.com/user-attachments/assets/60caf058-d497-455e-9a62-c15bd6ba355f)
+
+3. Select "Install New Libraries (Online)"
+
+![image](https://github.com/user-attachments/assets/9e9c9cba-9a6c-49d2-9ea3-bf0a38820551)
+
+4. Paste the link for the libraries in the box and press enter
+
+![image](https://github.com/user-attachments/assets/a21d54a7-52b9-46e0-bd01-22691d77379c)
+
+5. When asked to run a build task to check, agree and run the build task (it will run automatically, given that you pressed the right button
+
+## Collection
+
+In order to keep all of our teammates updated, every vendor library will have it's link provided here! If you notice something is missing, add it! Just make sure you follow this template:
+
+Library name: library link (year) (tested or untested)
+
+Now here are all of our libraries currently documented:
+
+* PhotoLib: https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json (2025) (Untested)
