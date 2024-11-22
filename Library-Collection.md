@@ -36,7 +36,7 @@ Libraries can be downloaded by doing the following things:
 
 ![image](https://github.com/user-attachments/assets/a21d54a7-52b9-46e0-bd01-22691d77379c)
 
-5. When asked to run a build task to check, agree and run the build task (it will run automatically, given that you pressed the right button
+5. When asked to run a build task to check, agree and run the build task (it will run automatically, given that you pressed the right button)
 
 ## Collection
 
