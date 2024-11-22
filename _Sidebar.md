@@ -1,1 +1,1 @@
-# Welcome to the wiki!
+Click on a blue link to be sent to that page :)
