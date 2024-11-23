@@ -7,7 +7,7 @@ In our robot, we use only the VictorSPX motor controller to control the motors, 
 
 # Defining a motor (Phoenix 5, may be deprecated)
 
-Import these classes first from the com.ctre.phoenix.motorcontrol package (make sure you have imported _both_ the Phoenix5 and Phoenix6 vendordeps):
+Import these classes first from the com.ctre.phoenix.motorcontrol package (make sure you have imported _both_ the Phoenix5 and Phoenix6 libraries):
 
 ```java
 import com.ctre.phoenix.motorcontrol.ControlMode;
@@ -20,7 +20,7 @@ When defining a motor (in Java), you must instantiate a VictorSPX class, with th
 VictorSPX motor = new VictorSPX(int device_number);
 ```
 
-You will usually have to define 4, 2 for left and 2 for right motors. Name your variables accordingly, and make them accessible to all methods within the "Robot" class (eg. Use private keyword).
+You will usually have to instantiate 4 VictorSPX objects, 2 for left and 2 for right motors. Name your variables accordingly, and make them accessible to all methods within the "Robot" class (eg. Use private keyword, and static keyboard so you don't have to instantiate the Robot class as well).
 
 # Defining a motor (No Phoenix 5, **UNTESTED**)
 
@@ -137,11 +137,14 @@ motor.stop();
 
 Stops the motor. Could potentially be started again by using .set().
 
-# Sources
+# For more info
 
+## Product Info
 https://store.ctr-electronics.com/products/victor-spx
 
+## Java class documentation (PWMMotorController)
 https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/motorcontrol/PWMMotorController.html#set(double)
 
+## Java class documentation (VictorSPX)
 https://api.ctr-electronics.com/phoenix/release/java/com/ctre/phoenix/motorcontrol/can/VictorSPX.html
 
