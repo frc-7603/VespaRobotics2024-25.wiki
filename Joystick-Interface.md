@@ -15,10 +15,10 @@ import edu.wpi.first.wpilibj.Joystick;
 Then, instantiate its class.
 
 ```java
-public static Joystick mainJoystick = new Joystick(0);
+Joystick mainJoystick = new Joystick(0);
 ```
 
-The number inside is the port number. In our case, it is port 0.
+The number inside is the port number. In our case, it is port 0. Make sure that it is accessible to add methods (eg. By using the private keyword, and the static keyword so you don't have to instantiate the robot class).
 
 # Using/Interfacing with a Joystick
 
@@ -79,3 +79,7 @@ boolean topButtonPressed = mainJoystick.getTop();
 boolean triggerButtonPressed = mainJoystick.getTrigger();
 boolean bumperButtonPressed = mainJoystick.getBumper();
 ```
+# For more info
+
+## Java class documentation (Joystick)
+https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Joystick.html
