@@ -56,8 +56,9 @@ https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-js
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
 
 
+
 Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag). 
 
 Link to [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
 
-Link to [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/apriltag-pipelines/3D-tracking.html)
+Link to [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/index.html)
