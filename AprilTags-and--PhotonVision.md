@@ -56,7 +56,7 @@ https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-js
 
 
 
-Link to [april.eecs.umich docs](https://april.eecs.umich.edu/software/apriltag). 
+Link to [April Laboratory](https://april.eecs.umich.edu/software/apriltag). 
 
 Link to [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
 
