@@ -51,7 +51,6 @@ Paste the following URL into the box that pops up:
 https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json
 
 # Getting Target Data
-.
 ## What is a PhotonCamera?
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
 
