@@ -1,1 +1,1 @@
-yay
+# The swerve project creator
