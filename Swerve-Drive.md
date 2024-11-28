@@ -4,7 +4,7 @@ The swerve project creator and [swerve API](https://v6.docs.ctr-electronics.com/
 
 The Swerve Project Generator is a tool often used for configuring and creating swerve-drive robot projects, particularly in robotics competitions like FRC.
 
-# Creating your Project
+# Swerve Requirements
 Before starting your swerve project, ensure the following requirements are met:
 
 - **Programming Environment**: Installed IDE (e.g., VS Code with WPILib extension for FRC projects).
