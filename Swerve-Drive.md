@@ -17,7 +17,7 @@ Before starting your swerve project, ensure the following requirements are met:
   - Vendor libraries (CTRE Phoenix, REVLib, etc.).
 
 # Creating Your Project
-1. Open your IDE (e.g., VS Code) and ensure the WPILib extension is installed.
+1. Open your IDE (e.g., VS Code WPILib) 
 2. Use the **WPILib Command Palette** to create a new project:
    - Select "Create a New Project."
    - Choose "Swerve Drive" as the project template.
