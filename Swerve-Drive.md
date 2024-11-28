@@ -1,3 +1,12 @@
+# Swerve Drive
+
+Swerve drive is a way of moving the robot that involves moving wheels composed of 2 parts: a motor that turns the direction of the wheel and a motor that drives the wheel. This allows the robot to have 2 dimensional movement which can make the robot execute tasks more efficiently because time does not need to be wasted turning the robot.
+
+Swerve drive wheels have 3 parameters:
+* Move, or "translate", in any direction 
+* Turn without moving
+* Turn while simultaneously moving
+
 # Swerve Requirements
 "The swerve project creator and [swerve API](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/tuner-swerve/index.html) have several limitations. These limitations are in place to maximize performance and improve maintainability."
 
