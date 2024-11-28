@@ -2,6 +2,9 @@
 
 It is entirely possible to simulate robot code from the FRC VSCode. This works on all platforms.
 
+### Information Wepbages: 
+You can find all information on the simulating the robot code here
+
 **This wiki page is a WIP!**
 
 # Running the simulator
