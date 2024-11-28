@@ -54,11 +54,57 @@ https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-js
 ## What is a PhotonCamera?
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
 
+### Instantiating
 
+To create a PhotonCamera instance, instantiate it like with any other class:
+
+```java
+PhotonCamera camera = new PhotonCamera("C270_HD_WEBCAM");
+```
+
+You must use "C270_HD_WEBCAM" as the string argument to the constructor, since the webcam we use has that name and is a Logitech C270.
 
 ## Getting the Pipeline Result
-.
 
+A pipeline result is simply just an object which contains aspects about all Apriltag targets that the camera detects.
+
+To get the latest result (what targets the camera detects at the time of the method being executed), simply use the .getLatestResult() method on the camera.
+
+```java
+PhotonPipelineResult allResults = camera.getLatestResult();
+```
+
+## Getting targets
+
+To get a list (not an arraylist nor an array) of targets, simply create a List of PhotonTrackedTarget objects.
+
+```java
+List<PhotonTrackedTarget> allTargets = allResults.getTargets();
+```
+
+Alternatively, get the best target that it detects.
+
+```java
+PhotonTrackedTarget bestTarget = allResults.getBestTargets();
+```
+
+## Getting info
+
+Call any of these methods on the target object (copied directly from the "getting target data" documentation):
+
+* double getYaw()/GetYaw(): The yaw of the target in degrees (positive right).
+
+* double getPitch()/GetPitch(): The pitch of the target in degrees (positive up).
+
+* double getArea()/GetArea(): The area (how much of the camera feed the bounding box takes up) as a percent (0-100).
+
+* double getSkew()/GetSkew(): The skew of the target in degrees (counter-clockwise positive).
+
+* double[] getCorners()/GetCorners(): The 4 corners of the minimum bounding box rectangle.
+
+* Transform2d getCameraToTarget()/GetCameraToTarget(): The camera to target transform. 
+
+# More info
 
 Link to [April Laboratory](https://april.eecs.umich.edu/software/apriltag). 
 
