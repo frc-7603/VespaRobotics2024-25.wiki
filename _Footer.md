@@ -1,1 +1,3 @@
-.
+# How to simulate robot code
+
+The first step is to open the command palette (cmd+shift+p or ctrl+shift+p). After doing that, type in "simulate robot code". You will be greeted with two options. I dont know what the drive thing does because macos so I click GUI. From there you will be greeted with a very confusing panel. The first step is to drag the keyboard 0 thing into the joystick 0 box. Make sure to do any adjustments to the keyboard settings if you wish to do so.
