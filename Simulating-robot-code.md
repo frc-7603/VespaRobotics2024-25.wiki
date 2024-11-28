@@ -19,4 +19,4 @@ You must have desktop support enabled to run the simluator GUI. If you are creat
 After opening, you will be greeted with a very confusing panel. The first step is to drag the keyboard 0 thing into the joystick 0 box. Make sure to do any adjustments to the keyboard settings if you wish to do so.
 
 ### Robot code compilation issues:
-Some robot libraries will not while the robot is being simulated. To check if the robot is NOT being simulated, you can use the RobotBase.isReal() property
+Some robot libraries will not while the robot is being simulated. To check if the robot is NOT being simulated, you can use the RobotBase.isReal() property.
