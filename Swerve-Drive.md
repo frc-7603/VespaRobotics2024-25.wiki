@@ -22,3 +22,19 @@ Before starting your swerve project, ensure the following requirements are met:
    - Select "Create a New Project."
    - Choose "Swerve Drive" as the project template.
    - Configure the project name and team number.
+
+# Configuring Modules
+Once the base project is created:
+
+1. **Module Configuration**:
+   - Identify your swerve module type (e.g., SDS MK4).
+   - Input parameters like gear ratios, wheel diameter, and motor IDs.
+
+2. **CAN Bus Setup**:
+   - Assign unique IDs to motor controllers for drive and steering.
+   - Configure CAN-based gyroscope.
+
+3. **Coordinate Frame**:
+   - Define the robot’s coordinate frame for field-centric control.
+   - Set the gyro's heading to align with the field at initialization.
+
