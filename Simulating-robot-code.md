@@ -8,7 +8,7 @@ It is entirely possible to simulate robot code from the FRC VSCode. This works o
 
 From the FRC VSCode, open the command palette by clicking on the WPILib icon or pressing Ctrl+Shift+P (or Cmd+Shift+P for macOS/Darwin systems). Search for "simulate robot code", and run it. Make sure you click the Sim GUI option if you want an option that works on all platforms. It is possible to use the real DriverStation to control the robot if you use Windows NT.
 
-##NOTE:
+## NOTE:
 You must have desktop support enabled to run the simluator GUI. If you are creating the file with the intention of running the simulator GUI, there will be an optional checkbox at the bottom that says "Enable Sim GUI". Ensure that it is it selected. If you have a file that has already been created without the Sim GUI enabled, simply open command pallet and type in "Change Desktop Support Enabled Setting" and select the option. Change the state to "true".
 
 # How to simulate robot code
