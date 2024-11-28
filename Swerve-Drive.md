@@ -3,3 +3,4 @@ The swerve project creator and [swerve API](https://v6.docs.ctr-electronics.com/
 
 # Creating your Project
 1. Wheel Radius (inches)
+** The radius can be found by measuring the width of the module wheel, then dividing that by 2.
