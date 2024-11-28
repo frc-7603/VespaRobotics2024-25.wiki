@@ -6,7 +6,7 @@ Shuffleboard is essentially a dashboard for FRC Robots which can be customized t
 
 # Running
 
-To run Shuffleboard, go into the FRC VS Code and click on the WPILib icon. Search for "Start Tool", click on it, and then click Shuffleboard.
+To run Shuffleboard, go into the FRC VS Code and open the command pallet by clicking on the WPILib icon or pressing Ctrl+Shift+P (or Cmd+Shift+P for Darwin/macOS systems). Search for "Start Tool", click on it, and then click Shuffleboard.
 
 Alternatively, you can go into the wpilib/2024/tools folder and run Shuffleboard.py (on Unix systems like Linux or macOS) or Shuffleboard.vbs (for Windows NT Systems).
 
