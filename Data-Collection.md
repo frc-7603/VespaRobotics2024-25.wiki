@@ -1,7 +1,7 @@
 # Info Pages
 
-Swerve: https://compendium.readthedocs.io/en/latest/tasks/drivetrains/swerve.html
-Code Simulation: https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-simulation/introduction.html
+* Swerve: https://compendium.readthedocs.io/en/latest/tasks/drivetrains/swerve.html
+* Code Simulation: https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-simulation/introduction.html
 
 # Libraries
 
