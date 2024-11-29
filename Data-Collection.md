@@ -1,5 +1,17 @@
 # Info Pages
 
+## Overview
+
+Info pages, otherwise known as "Documentation" or "Docs", are simply websites that have tons of information on certain topics. These info pages are used all the time by the top teams in order to get the best out of the resources that have available. 
+
+## Collection
+
+In order to keep expanding on pre-existing pages, or to simply re-direct users on the wiki to the official documentation, we ask you to simply provide us with 2 things in order to add to the collection. Here's the template we want you to use:
+
+_Topic name: link_
+
+Down below you can add to our list using the above template. Contribute away!
+
 * Swerve: https://compendium.readthedocs.io/en/latest/tasks/drivetrains/swerve.html
 * Code Simulation: https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-simulation/introduction.html
 
@@ -48,7 +60,7 @@ Libraries can be downloaded by doing the following things:
 
 In order to keep all of our teammates updated, every vendor library will have it's link provided here! If you notice something is missing, add it! Just make sure you follow this template:
 
-Library name: library link (year) (tested or untested)
+_Library name: library link (year) (tested or untested)_
 
 Now here are all of our libraries currently documented:
 
