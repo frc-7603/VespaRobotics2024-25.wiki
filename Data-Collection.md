@@ -14,6 +14,8 @@ Down below you can add to our list using the above template. Contribute away!
 
 * Swerve: https://compendium.readthedocs.io/en/latest/tasks/drivetrains/swerve.html
 * Code Simulation: https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-simulation/introduction.html
+* Swerve Drive Encoders: https://v5.docs.ctr-electronics.com/en/latest/ch12a_BringUpCANCoder.html?authuser=0
+* Swerve Drive Encoders (PDF Manual): https://drive.google.com/file/d/1IUe4ZwoPu-x50IEQJe70WBDCIrXc41TE/view
 
 # Libraries
 
