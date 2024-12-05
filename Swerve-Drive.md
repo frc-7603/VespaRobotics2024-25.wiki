@@ -47,6 +47,26 @@ Once the base project is created:
    - Define the robot’s coordinate frame for field-centric control.
    - Set the gyro's heading to align with the field at initialization.
 
+# The ChassisSpeeds Class
+
+**Kinematics:** Use of velocities and vectors to move the robot.
+
+**Odometry:** Use of sensors to estimate the robots position.
+
+The `ChassisSpeeds` object represents the speeds of a robot chassis. This struct has three components:
+
+- `vx` : The velocity of the robot in the x (forward) direction. Ve+ = Forward, Ve- = Backwards.
+
+- `vy` : The velocity of the robot in the y (sideways) direction. Ve+ = Left, Ve- = Right.
+
+- `omega` : The angular velocity of the robot in radians per second.
+
+Ex. `var speeds = new ChassisSpeeds(3.0, -2.0, Math.PI);`
+- Moves 3m per second foward, 2m per second right, rotating counter clockwise π rad (180°) 
+
+The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the starting position of the robot as opposed to the current position of the robot.
+
+# Swerve Drive Kinematics
 
 
 
