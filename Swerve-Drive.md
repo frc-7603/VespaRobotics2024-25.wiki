@@ -66,9 +66,9 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 
 **Kinematics:** Use of velocities and vectors to move the robot.
 
-`SwerveModuleState`: Contains angles and velocities for the of a single module of a swerve drive. The constructor takes in two arguments, the velocity of the wheel on the module (m/s), and the angle of the module (Rad).
+`SwerveModuleState`: Contains information on the velocity and angle a single module of the swerve drive. The constructor takes in two arguments, the velocity of the wheel on the module (m/s), and the angle of the module (Rad).
 
-`SwerveDriveKinematics` : Class that converts between `ChasisSpeeds` object and `SwerveModuleState`.
+`SwerveDriveKinematics` : Class that converts between `ChasisSpeeds` object and `SwerveModuleState`. The constructor takes 2 or more arguments and takes the 2d location of the modules.
 
 # Swerve Drive Odemetry
 
