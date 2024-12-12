@@ -50,6 +50,12 @@ Paste the following URL into the box that pops up:
 
 https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json
 
+# Hardware
+(VespaRobotics has hardware to run PhotonVision. We have a Raspberry Pi 4). 
+## Coprocessor Recommendations
+"When selecting a coprocessor, it is important to consider various factors, particularly when it comes to AprilTag detection. Opting for a coprocessor with a more powerful CPU can generally result in higher FPS AprilTag detection, leading to more accurate pose estimation."
+
+
 # Getting Target Data
 ## What is a PhotonCamera?
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
