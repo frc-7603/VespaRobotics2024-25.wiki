@@ -43,9 +43,8 @@ We can determine the correct position:
 2. The detection algorithm searches for the square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 3. based on the known tag size and camera parameters.
 
 # PhotonVision
-"PhotonVision is a free, fast, and easy-to-use vision processing solution for the FIRSTRobotics Competition. PhotonVision is designed to get vision working on your robot quickly, without the significant cost of other similar solutions."
 
-PhotonVision is very affordable, has a easy to use user interface, multi-camera support.
+PhotonVision is free, fast, easy-to-use vision processing solution for the FIRSTRobotics Competition. PhotonVision is designed to get vision working on your robot quickly and PhotonVision has multi-camera support.
 
 # Installing PhotonLib
 Click on the WPI icon in your VS Code window (WPILib's VSCode) or hit Ctrl+Shift+P (Cmd+Shift+P on macOS) to bring up the command palette. Type, “Manage Vendor Libraries” and select the “WPILib: Manage Vendor Libraries” option. Then, select the “Install new library (online)” option.
