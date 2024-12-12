@@ -58,7 +58,7 @@ The `ChassisSpeeds` object represents the speeds of a robot chassis. This struct
 - `omega` : The angular velocity of the robot in radians per second.
 
 Ex. `var speeds = new ChassisSpeeds(3.0, -2.0, Math.PI);`
-- Moves 3m per second foward, 2m per second right, rotating counter clockwise π rad (180°) 
+- Moves 3m per second forward, 2m per second right, rotating counter clockwise π rad (180°) 
 
 The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the starting position of the robot as opposed to the current position of the robot.
 
@@ -74,10 +74,12 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 
 **Odometry:** Use of sensors to estimate the robots position.
 
-`SwerveDrivetrain` : Class that handles odometry, configuration, & control of drivetrain 
-* Class requires the following mandatory parameters (what do they do? idk)
-- withCANbusName()
-- withPigeon2Id()
+`SwerveDriveOdometry` : Class that handles odometry, configuration, & control of drivetrain 
+* Class requires the following mandatory arguments
+- SwerveDriveKinematics
+- Rotation2d (Angle reported by gyroscope)
+- SwerveModulePosition (Initial Position of swerve modules)
+
 
 ***
 
