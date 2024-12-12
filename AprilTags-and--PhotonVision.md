@@ -51,10 +51,7 @@ Paste the following URL into the box that pops up:
 https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json
 
 # Hardware
-(VespaRobotics has hardware to run PhotonVision. We have a Raspberry Pi 4). 
-## Coprocessor Recommendations
-"When selecting a coprocessor, it is important to consider various factors, particularly when it comes to AprilTag detection. Opting for a coprocessor with a more powerful CPU can generally result in higher FPS AprilTag detection, leading to more accurate pose estimation."
-
+Here at VespaRobotics we have the hardware to run PhotonVision being Raspberry Pi 4 and a webcam. (We would like to upgrade to a Raspberry Pi 5)
 
 # Getting Target Data
 ## What is a PhotonCamera?
