@@ -38,7 +38,7 @@ We can determine the correct position:
 - Use multiple cameras to estimate position.
 - Look at multiple targets to estimate location.
 
-## How It Works: (Short Summary)
+### How It Works: (Short Summary)
 1. The system captures images using a camera.
 2. The detection algorithm searches for the square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 3. based on the known tag size and camera parameters.
 
@@ -46,17 +46,16 @@ We can determine the correct position:
 
 PhotonVision is free, fast, easy-to-use vision processing solution for the FIRSTRobotics Competition. PhotonVision is designed to get vision working on your robot quickly and PhotonVision has multi-camera support.
 
-# Installing PhotonLib
+## Installing PhotonLib
 Click on the WPI icon in your VS Code window (WPILib's VSCode) or hit Ctrl+Shift+P (Cmd+Shift+P on macOS) to bring up the command palette. Type, “Manage Vendor Libraries” and select the “WPILib: Manage Vendor Libraries” option. Then, select the “Install new library (online)” option.
 
 Paste the following URL into the box that pops up:
 
 https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json
 
-# Hardware
+## Hardware
 Here at VespaRobotics we have the hardware to run PhotonVision being Raspberry Pi 4 and a webcam. (We would like to upgrade to a Raspberry Pi 5)
 
-# Getting Target Data
 ## What is a PhotonCamera?
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
 
@@ -70,8 +69,8 @@ PhotonCamera camera = new PhotonCamera("C270_HD_WEBCAM");
 
 You must use "C270_HD_WEBCAM" as the string argument to the constructor, since the webcam we use has that name and is a Logitech C270.
 
-# About Pipelines
-## What is a pipeline?
+## About Pipelines
+### What is a pipeline?
 A vision pipeline is a series of steps that are used to acquire an image, process it, and analyzing it to find a target. In most FRC games, this means processing an image in order to detect an AprilTag.
 
 ## Getting the Pipeline Result
@@ -100,6 +99,8 @@ PhotonTrackedTarget bestTarget = allResults.getBestTargets();
 
 ## Getting info
 
+## Getting Target Data
+
 Call any of these methods on the target object (copied directly from the "getting target data" documentation):
 
 * double getYaw()/GetYaw(): The yaw of the target in degrees (positive right).
@@ -114,7 +115,7 @@ Call any of these methods on the target object (copied directly from the "gettin
 
 * Transform2d getCameraToTarget()/GetCameraToTarget(): The camera to target transform. 
 
-# Camera Tuning / Input
+## Camera Tuning / Input
 PhotonVision’s “Input” tab contains settings that affect the image captured by the currently selected camera. This includes camera exposure and brightness, as well as resolution.
 
 # More info
