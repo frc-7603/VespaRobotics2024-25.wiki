@@ -70,6 +70,7 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 
 **Odometry:** Use of sensors to estimate the robots position.
 
+'SwerveDriveTrain' : Class that handles odometry, configuration, & control of drivetrain 
 
 
 ***
