@@ -49,10 +49,6 @@ Once the base project is created:
 
 # The ChassisSpeeds Class
 
-**Kinematics:** Use of velocities and vectors to move the robot.
-
-**Odometry:** Use of sensors to estimate the robots position.
-
 The `ChassisSpeeds` object represents the speeds of a robot chassis. This struct has three components:
 
 - `vx` : The velocity of the robot in the x (forward) direction. Ve+ = Forward, Ve- = Backwards.
@@ -68,6 +64,11 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 
 # Swerve Drive Kinematics
 
+**Kinematics:** Use of velocities and vectors to move the robot.
+
+# Swerve Drive Odemetry
+
+**Odometry:** Use of sensors to estimate the robots position.
 
 
 
