@@ -75,10 +75,10 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 **Odometry:** Use of sensors to estimate the robots position.
 
 `SwerveDriveOdometry` : Class that handles odometry, configuration, & control of drivetrain 
-* Class requires the following mandatory arguments
-- SwerveDriveKinematics
-- Rotation2d (Angle reported by gyroscope)
-- SwerveModulePosition (Initial Position of swerve modules)
+** Class requires the following mandatory arguments:
+* SwerveDriveKinematics
+* Rotation2d (Angle reported by gyroscope)
+* SwerveModulePosition (Initial Position of swerve modules)
 
 
 ***
