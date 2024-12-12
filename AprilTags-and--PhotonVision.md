@@ -70,6 +70,10 @@ PhotonCamera camera = new PhotonCamera("C270_HD_WEBCAM");
 
 You must use "C270_HD_WEBCAM" as the string argument to the constructor, since the webcam we use has that name and is a Logitech C270.
 
+# About Pipelines
+## What is a pipeline?
+A vision pipeline is a series of steps that are used to acquire an image, process it, and analyzing it to find a target. In most FRC games, this means processing an image in order to detect an AprilTag.
+
 ## Getting the Pipeline Result
 
 A pipeline result is simply just an object which contains aspects about all Apriltag targets that the camera detects.
@@ -109,6 +113,9 @@ Call any of these methods on the target object (copied directly from the "gettin
 * double[] getCorners()/GetCorners(): The 4 corners of the minimum bounding box rectangle.
 
 * Transform2d getCameraToTarget()/GetCameraToTarget(): The camera to target transform. 
+
+# Camera Tuning / Input
+PhotonVision’s “Input” tab contains settings that affect the image captured by the currently selected camera. This includes camera exposure and brightness, as well as resolution.
 
 # More info
 
