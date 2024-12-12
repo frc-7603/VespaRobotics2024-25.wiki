@@ -78,3 +78,5 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 Link to [CTR](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/tuner-swerve/index.html)
 
 Link to [Swerve Drive doc](https://compendium.readthedocs.io/en/latest/tasks/drivetrains/swerve.html)
+
+Link to [FRC doc] (https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-kinematics.html)
