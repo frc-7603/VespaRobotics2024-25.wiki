@@ -12,8 +12,8 @@ _Topic name: link_
 
 Down below you can add to our list using the above template. Contribute away!
 
-### WPIlib Download Link
-https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html
+### WPILib IDE
+* Download Link: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html
 
 
 ### Swerve Drive Collections:
