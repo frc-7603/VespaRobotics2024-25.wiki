@@ -57,7 +57,7 @@ The `ChassisSpeeds` object represents the speeds of a robot chassis. This struct
 
 - `omega` : The angular velocity of the robot in radians per second.
 
-Ex. `var speeds = new ChassisSpeeds(3.0, -2.0, Math.PI);`
+Ex. `ChassisSpeeds VarName = new ChassisSpeeds(3.0, -2.0, Math.PI);`
 - Moves 3m per second forward, 2m per second right, rotating counter clockwise π rad (180°) 
 
 The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the starting position of the robot as opposed to the current position of the robot.
