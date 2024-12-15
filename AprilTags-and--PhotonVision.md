@@ -73,6 +73,13 @@ You must use "C270_HD_WEBCAM" as the string argument to the constructor, since t
 ### What is a pipeline?
 A vision pipeline is a series of steps that are used to acquire an image, process it, and analyzing it to find a target. In most FRC games, this means processing an image in order to detect an AprilTag.
 
+## Vision Pipelines
+A pipeline is a sequence of steps to process the image from the camera, including:
+
+1. Image acquisition.
+2. Image processing (e.g., detecting AprilTags).
+3. Target analysis.
+
 ## Getting the Pipeline Result
 
 A pipeline result is simply just an object which contains aspects about all Apriltag targets that the camera detects.
