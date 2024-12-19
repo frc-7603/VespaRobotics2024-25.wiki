@@ -7,7 +7,7 @@ Swerve drive wheels have 3 parameters:
 * Turn without moving
 * Turn while simultaneously moving
 
-# Swerve Requirements
+# Information Related to the Usage of Swerve Project Creator
 "The swerve project creator and [swerve API](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/tuner-swerve/index.html) have several limitations. These limitations are in place to maximize performance and improve maintainability."
 
 
