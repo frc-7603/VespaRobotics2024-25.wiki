@@ -125,6 +125,8 @@ Call any of these methods on the target object (copied directly from the "gettin
 ## Camera Tuning / Input
 PhotonVision’s “Input” tab contains settings that affect the image captured by the currently selected camera. This includes camera exposure and brightness, as well as resolution.
 
+## Camera Calibration
+When a camera that is being used for PhotonVision hasn't been used for a bit, it is required to be re-calibrated. This re-calibration can be done using a black and white check board pattern 
 # More info
 
 Link to [April Laboratory](https://april.eecs.umich.edu/software/apriltag). 
