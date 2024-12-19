@@ -24,7 +24,6 @@ If the camera’s position on the robot is known, the robot’s position on the 
 These estimates can be incorporated into the WPILib pose estimation classes. AprilTags by allowing 3D pose estimation, which includes both the position and orientation of the tag in 3D space.
 
 
-
 ## 2D to 3D Ambiguity
 
 "The process of translating the four known corners of the target in the image (two-dimensional) into a real-world position relative to the camera (three-dimensional) is inherently ambiguous. That is to say, there are multiple real-world positions that result in the target corners ending up in the same spot in the camera image."
@@ -127,6 +126,29 @@ PhotonVision’s “Input” tab contains settings that affect the image capture
 
 ## Camera Calibration
 When a camera that is being used for PhotonVision hasn't been used for a bit, it is required to be re-calibrated. This re-calibration can be done using a black and white check board pattern 
+
+
+### Calibration tips for a more accurate result:
+
+- Ensure your the images you take have the target in different positions and angles, with as big of a difference between angles as possible. It is important to make sure the target overlay still lines up with the board while doing this. Tilt no more than 45 degrees.
+
+- Use as big of a calibration target as the printer can print.
+
+- Ensure that your printed pattern has enough white border around it.
+
+- Ensure your camera don't move during the duration of the calibration.
+
+- Make sure you get all 12 images from varying distances and angles.
+
+- Take at least one image that covers the total image area, and generally ensure that you get even coverage of the lens with your image set.
+
+- Have good lighting, having a diffusely lit target would be best (light specifically shining on the target without shadows).
+
+- Ensure the calibration target is completely flat and does not bend or fold in any way. It should be mounted/taped down to something flat.
+
+- Avoid having targets that are parallel to the lens of the camera / straight on towards the camera as much as possible. You want angles and variations within your calibration images.
+
+
 # More info
 
 Link to [April Laboratory](https://april.eecs.umich.edu/software/apriltag). 
