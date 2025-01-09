@@ -77,4 +77,5 @@ _Library name: library link (year) (tested or untested)_
 
 Now here are all of our libraries currently documented:
 
-* PhotoLib: https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json (2025) (Untested)
+* PhotonLib: https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json (2025) (Untested)
+* Phoenix 6: https://maven.ctr-electronics.com/release/com/ctre/phoenix6/latest/Phoenix6-frc2025-latest.json (2025) (Untested)
