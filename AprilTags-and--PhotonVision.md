@@ -148,6 +148,11 @@ When a camera that is being used for PhotonVision hasn't been used for a bit, it
 
 - Avoid having targets that are parallel to the lens of the camera / straight on towards the camera as much as possible. You want angles and variations within your calibration images.
 
+# Raspberry Pi Installation
+
+
+
+Link to [April Laboratory](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html). 
 
 # More info
 
