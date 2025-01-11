@@ -159,10 +159,14 @@ To run and use PhotonVision on a Raspberry Pi, follow these steps.
  - [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html) installation image or jar file (The image is on the Photon Vision GitHub (Look for a RaspberryPi.img file))
  - Raspberry Pi Imager tool or other software to flash the OS
 
+## Steps to Install and Run PhotonVision
+1. Download the latest Raspberry Pi OS from here or PhotonVision's dedicated Pi image (if available).
+2. Flash the OS onto the microSD card using the Raspberry Pi Imager or Balena Etcher.
 
 
 
-Link to [April Laboratory](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html). 
+Link to [PhotonVision doc](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html). 
+
 
 # More info
 
