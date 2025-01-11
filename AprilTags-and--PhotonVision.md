@@ -156,7 +156,7 @@ To run and use PhotonVision on a Raspberry Pi, follow these steps.
  - Raspberry Pi (3 or 4, or later recommended for better performance)
  - Access to a monitor, keyboard, and mouse (For testing)
 ### Software
- - [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html) installation image or jar file (The image is on the Photon Vision GitHub (Look for a RaspberryPi.img file))
+ - [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html) installation image or jar file (The image is on the Photon Vision GitHub (Make sure you download the image that ends in ‘-RaspberryPi.xz’.))
  - Raspberry Pi Imager tool or other software to flash the OS
 
 ## Steps to Install and Run PhotonVision
