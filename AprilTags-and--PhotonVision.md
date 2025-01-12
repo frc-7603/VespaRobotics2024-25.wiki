@@ -163,7 +163,8 @@ To run and use PhotonVision on a Raspberry Pi, follow these steps.
 
 
 
-Link to [PhotonVision doc](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html). 
+Link to [PhotonVision doc](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html). |
+
 Link to [Photon Vision GitHub](https://github.com/PhotonVision/photonvision/releases)
 
 # More info
