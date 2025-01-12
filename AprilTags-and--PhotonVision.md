@@ -63,10 +63,8 @@ Here at VespaRobotics we have the hardware to run PhotonVision being Raspberry P
 To create a PhotonCamera instance, instantiate it like with any other class:
 
 ```java
-PhotonCamera camera = new PhotonCamera("C270_HD_WEBCAM");
+PhotonCamera camera = new PhotonCamera("photonvision");
 ```
-
-You must use "C270_HD_WEBCAM" as the string argument to the constructor, since the webcam we use has that name and is a Logitech C270.
 
 ## About Pipelines
 ### What is a pipeline?
