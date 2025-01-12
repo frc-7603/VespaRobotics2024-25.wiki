@@ -163,7 +163,7 @@ To run and use PhotonVision on a Raspberry Pi, follow these steps.
 
 ## Steps to Install and Run PhotonVision
 1. Download the latest Raspberry Pi OS from here or PhotonVision's dedicated Pi image (if available).
-2. Flash the OS onto the microSD card using the Raspberry Pi Imager or Balena Etcher.
+2. Flash the OS onto the microSD card using the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) or Balena Etcher.
 
 
 
