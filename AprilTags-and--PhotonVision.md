@@ -66,6 +66,10 @@ To create a PhotonCamera instance, instantiate it like with any other class:
 PhotonCamera camera = new PhotonCamera("photonvision");
 ```
 
+```java
+camera = new PhotonCamera("photonvision");
+```
+
 ## About Pipelines
 ### What is a pipeline?
 A vision pipeline is a series of steps that are used to acquire an image, process it, and analyzing it to find a target. In most FRC games, this means processing an image in order to detect an AprilTag.
