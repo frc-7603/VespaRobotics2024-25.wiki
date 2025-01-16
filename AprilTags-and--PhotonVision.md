@@ -123,33 +123,6 @@ Call any of these methods on the target object (copied directly from the "gettin
 
 * Transform2d getCameraToTarget()/GetCameraToTarget(): The camera to target transform. 
 
-## Camera Tuning / Input
-PhotonVision’s “Input” tab contains settings that affect the image captured by the currently selected camera. This includes camera exposure and brightness, as well as resolution.
-
-## Camera Calibration
-When a camera that is being used for PhotonVision hasn't been used for a bit, it is required to be re-calibrated. This re-calibration can be done using a black and white check board pattern 
-
-
-### Calibration tips for a more accurate result:
-
-- Ensure your the images you take have the target in different positions and angles, with as big of a difference between angles as possible. It is important to make sure the target overlay still lines up with the board while doing this. Tilt no more than 45 degrees.
-
-- Use as big of a calibration target as the printer can print.
-
-- Ensure that your printed pattern has enough white border around it.
-
-- Ensure your camera don't move during the duration of the calibration.
-
-- Make sure you get all 12 images from varying distances and angles.
-
-- Take at least one image that covers the total image area, and generally ensure that you get even coverage of the lens with your image set.
-
-- Have good lighting, having a diffusely lit target would be best (light specifically shining on the target without shadows).
-
-- Ensure the calibration target is completely flat and does not bend or fold in any way. It should be mounted/taped down to something flat.
-
-- Avoid having targets that are parallel to the lens of the camera / straight on towards the camera as much as possible. You want angles and variations within your calibration images.
-
 # Raspberry Pi Installation
 To run and use PhotonVision on a Raspberry Pi, follow these steps.
 
@@ -177,6 +150,33 @@ In theory, it is possible to run it on a conventional Linux computer as well. Cu
 Link to [PhotonVision doc](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html).
 
 Link to [Photon Vision GitHub](https://github.com/PhotonVision/photonvision/releases)
+
+## Camera Tuning / Input
+PhotonVision’s “Input” tab contains settings that affect the image captured by the currently selected camera. This includes camera exposure and brightness, as well as resolution.
+
+## Camera Calibration
+When a camera that is being used for PhotonVision hasn't been used for a bit, it is required to be re-calibrated. This re-calibration can be done using a black and white check board pattern 
+
+
+### Calibration tips for a more accurate result:
+
+- Ensure your the images you take have the target in different positions and angles, with as big of a difference between angles as possible. It is important to make sure the target overlay still lines up with the board while doing this. Tilt no more than 45 degrees.
+
+- Use as big of a calibration target as the printer can print.
+
+- Ensure that your printed pattern has enough white border around it.
+
+- Ensure your camera don't move during the duration of the calibration.
+
+- Make sure you get all 12 images from varying distances and angles.
+
+- Take at least one image that covers the total image area, and generally ensure that you get even coverage of the lens with your image set.
+
+- Have good lighting, having a diffusely lit target would be best (light specifically shining on the target without shadows).
+
+- Ensure the calibration target is completely flat and does not bend or fold in any way. It should be mounted/taped down to something flat.
+
+- Avoid having targets that are parallel to the lens of the camera / straight on towards the camera as much as possible. You want angles and variations within your calibration images.
 
 # More info
 
