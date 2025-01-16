@@ -70,7 +70,7 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 
 `SwerveDriveKinematics` : Class that converts between `ChasisSpeeds` object and `SwerveModuleState`. The constructor takes 2 or more arguments and takes the 2d location of the modules.
 
-# Swerve Drive Odemetry
+# Swerve Drive Odometry
 
 **Odometry:** Use of sensors to estimate the robots position.
 
@@ -79,6 +79,44 @@ The static `ChassisSpeeds.fromFieldRelativeSpeeds` takes angles relative to the 
 * SwerveDriveKinematics
 * Rotation2d (Angle reported by gyroscope)
 * SwerveModulePosition (Initial Position of swerve modules)
+
+# CANCoder
+
+We use the CANCoder as the encoder, so they have to be instantiated like this:
+
+```java
+CANCoder motor = new CANCoder(num);
+```
+
+The number goes from 1 to 4 on our robot. 2 and 3 are reversed. Look at the robot's numbers.
+
+# TalonFX
+
+Meanwhile, for the TalonFX, they are the real motors. The drive motor is the cancoder id + 0 (concatenation, not addition), and the turn motor is the cancoder id + 1 (concatenation, not addition).
+
+# Swerve Module
+
+The swerve module class is esesntially a class which represents a wheel. It accepts many arguments, such as the drive motor, which makes it drive, the turn motor, which makes it turn, the encoder, which makes detect where it is, and the direction, which makes it detect where it goes. The direction is whether or not the motor is reversed.
+
+pidconfig constants tell the pid controllers what to do. ks is how much voltage to apply to get past friction. kv is the velocity. ka is te acceleration voltage. kp is to deal with the error of how much rpm. 
+
+For the drive speed and turn speed, they are self explanatory. The speed is from -1 to 1, like most other motors. The turn speed is the same thing, though it should not be used.
+
+The TurnTo method just turns to a specific region. The min rpm is 100 and max is 200. The rotation is -1 to 1. 1 rotation is 90 deg right, -1 rotation is 90 deg left.
+
+Setpoint seems to be how to get from one position to another. 10 sec can be modified. 
+
+# Drivetrain
+
+A drivetrain groups swerve modules together, and it makes it so that they can all be moved at the same time. 
+
+Direction accepts an angle, and it goes from -1 to 1. The turn is added to it, and it is how much the robot needs to spin. 
+
+Setspeed is self-explanatory. It goes from -1 to 1.
+
+# Errors and Error Constants
+
+
 
 
 ***
