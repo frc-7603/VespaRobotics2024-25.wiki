@@ -170,6 +170,10 @@ Open a web browser and go to:
 http://photonvision.local:5800
 ```
 
+# Other OSes
+
+In theory, it is possible to run it on a conventional Linux computer as well. Currently, there is testing done to try to get it working on a normal computer. Currently, it runs on a normal computer, but camera does not work currently.
+
 Link to [PhotonVision doc](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html).
 
 Link to [Photon Vision GitHub](https://github.com/PhotonVision/photonvision/releases)
