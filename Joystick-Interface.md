@@ -79,6 +79,27 @@ boolean topButtonPressed = mainJoystick.getTop();
 boolean triggerButtonPressed = mainJoystick.getTrigger();
 boolean bumperButtonPressed = mainJoystick.getBumper();
 ```
+
+# Xbox Controller
+
+The Xbox controller is a variation of the joystick used for swerve drive. It still needs deadzones (also now including the trigger) and port (always 0).
+
+The left joystick is 0 and 1. It is the same thing as the joystick mentioned before. The other joystick is 4 and 5. (4 is X_AXIS, 5 is Y_AXIS).
+
+Triggers (top of the controller, the tall button which can be pushed down) have axes 2 and 3. Left trigger is axis 2. Right trigger is axis 3.
+
+# Swerve Drive Integration
+
+The speed of the robot is obtained through the left and right joysticks.
+
+You need to use Math.abs()
+
+The speed has to be divided by 5 since the robot is fast. Other values could be tried to make it faster or slower. It uses the left joystick.
+
+The drive direction is just the direction in which the robot goes. It uses the left joystick.
+
+The turn just turns your robot. It uses the right joystick.
+
 # For more info
 
 ## Java class documentation (Joystick)
