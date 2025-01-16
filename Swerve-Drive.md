@@ -114,9 +114,11 @@ Direction accepts an angle, and it goes from -1 to 1. The turn is added to it, a
 
 Setspeed is self-explanatory. It goes from -1 to 1.
 
-# Errors and Error Constants
+# Other stuff in Robot.java
 
+The offset is 0.350. The unit is unknown (although it is probably the amount of rotations).
 
+For joystick/controller stuff, see the dedicated joystick page (follow the Unix philosophy).
 
 
 ***
