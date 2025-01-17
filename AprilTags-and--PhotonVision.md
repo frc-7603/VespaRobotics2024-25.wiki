@@ -185,3 +185,7 @@ Link to [April Laboratory](https://april.eecs.umich.edu/software/apriltag).
 Link to [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
 
 Link to [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/index.html)
+
+Link to [PhotonVision doc](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html).
+
+Link to [Photon Vision GitHub](https://github.com/PhotonVision/photonvision/releases)
