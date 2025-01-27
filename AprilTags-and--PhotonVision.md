@@ -39,7 +39,8 @@ We can determine the correct position:
 
 ### How It Works: (Short Summary)
 1. The system captures images using a camera.
-2. The detection algorithm searches for the square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 3. based on the known tag size and camera parameters.
+2. The detection algorithm searches for the square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 
+3. based on the known tag size and camera parameters.
 
 # PhotonVision
 
@@ -178,6 +179,35 @@ When a camera that is being used for PhotonVision hasn't been used for a bit, it
 
 - Avoid having targets that are parallel to the lens of the camera / straight on towards the camera as much as possible. You want angles and variations within your calibration images.
 
+
+# Summary of AprilTags and PhotonVision 
+
+**AprilTags Overview**  
+- AprilTags are visual tags similar to QR codes, designed for high-accuracy 3D localization with low data payloads (4–12 bits).  
+- Useful for robots to determine their position and orientation on the field.  
+- Developed since 2011 and rely on robust camera calibration for accurate 3D pose estimation.  
+
+**Key Features**  
+- **3D Alignment**: Calculates the camera's 3D position relative to a tag using camera parameters and field positions.  
+- **Ambiguity Handling**: Resolves 2D-to-3D ambiguities using odometry, pose filtering, multiple cameras, or tag analysis.  
+
+**PhotonVision**  
+- A free vision processing tool designed for FRC robots.  
+- Supports multiple cameras and offers tools for detecting AprilTags.  
+
+**Getting Started with PhotonVision**  
+1. Install PhotonLib via VS Code (WPILib).  
+2. Use Raspberry Pi 4 or later for best performance.  
+3. Access the PhotonVision web dashboard via `http://photonvision.local:5800`.  
+
+**Pipeline Features**  
+- Processes camera images to detect tags, analyze targets, and compute pose.  
+- Retrieve results and target data through methods like `.getLatestResult()` or `.getTargets()`.  
+
+**Camera Calibration Tips**  
+- Use a black-and-white checkerboard pattern, ensuring it’s flat and well-lit.  
+- Take 12+ images at varying angles and distances for accurate calibration.  
+
 # More info
 
 Link to [April Laboratory](https://april.eecs.umich.edu/software/apriltag). 
@@ -185,7 +215,5 @@ Link to [April Laboratory](https://april.eecs.umich.edu/software/apriltag).
 Link to [FRC](https://docs.wpilib.org/en/stable/docs/software/vision-processing/apriltag/apriltag-intro.html#application-to-frc)
 
 Link to [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/index.html)
-
-Link to [PhotonVision doc](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html).
 
 Link to [Photon Vision GitHub](https://github.com/PhotonVision/photonvision/releases)
