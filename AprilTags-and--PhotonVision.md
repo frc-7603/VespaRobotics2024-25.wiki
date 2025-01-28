@@ -10,6 +10,7 @@ AprilTags have been in development since 2011, and have been refined over the ye
 
 Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag).
 
+### Don't Want to read my 6 page Wiki on Photon Vision? Read the summary at the bottom. (Under Summary of AprilTags and PhotonVision)
 
 # 3D Alignment
 
