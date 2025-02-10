@@ -33,6 +33,12 @@ Can be calculated via a cad software.
 
 **Note**: It is very important for the true max speed of the robot to be measured. It encodes information on how much motor torque can actually be used to accelerate the robot. This can be measured by driving the robot at max speed on a charged battery or estimated by using 85% of the module's free speed.
 
+**Wheel COF**: Coefficient of friction between the wheels and the carpet.
+
+**Drive Motor**: Type of motor used.
+
+**Current Limit**: The supply current limit applied to the drive motor controllers, in Amps.
+
 # Auto Builder Parameters        
 `Pose Supplier` (`Supplier<Pose2d>`, `poseSupplier`), Gives you an updated `Pose2d`
 
