@@ -10,7 +10,8 @@ This system uses Bézier curves for precise path shaping, with a holonomic mode 
 Mass of robot. Max 150kg.
 
 ## Robot MOI
-MOI: The moment of inertia is defined as the ratio of the net angular momentum of a system relative to its angular velocity around a principal axis
+MOI: The moment of inertia is defined as the ratio of the net angular momentum of a system relative to its angular velocity around a principal axis. 
+
 Can be calculated via a cad software.
 
 # Auto Builder Parameters        
