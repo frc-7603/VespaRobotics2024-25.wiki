@@ -1,13 +1,13 @@
 
 # Auto Builder Perameters        
-Supplier<Pose2d> poseSupplier,
-Consumer<Pose2d> resetPose,
-Supplier<ChassisSpeeds> robotRelativeSpeedsSupplier,
-Consumer<ChassisSpeeds> output,
-PathFollowingController controller,
-RobotConfig robotConfig,
-BooleanSupplier shouldFlipPath,
-Subsystem... driveRequirements)
+Supplier<Pose2d> poseSupplier, 
+Consumer<Pose2d> resetPose, 
+Supplier<ChassisSpeeds> robotRelativeSpeedsSupplier, 
+Consumer<ChassisSpeeds> output, 
+PathFollowingController controller, 
+RobotConfig robotConfig, 
+BooleanSupplier shouldFlipPath, 
+Subsystem... driveRequirements
 
 # Overview
 This system uses Bézier curves for precise path shaping, with a holonomic mode that separates rotation from movement direction. It features real-time path previews, event markers for triggering actions, and modular routines for autonomous tasks. The system includes automatic saving, file management, and a robot-side vendor library for custom path commands. It supports full autonomous command generation with PathPlannerLib's auto builder and real-time telemetry. Additionally, it offers hot reload for updates without redeploying code and automatic pathfinding using AD* in PathPlannerLib.
