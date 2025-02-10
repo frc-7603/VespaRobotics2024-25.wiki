@@ -21,7 +21,7 @@ Can be calculated via a cad software.
 
 **Bumper Offset X**: Distance of the center of the bumpers from the center of the robot along the X axis (Positive values: bumper is forward of robot center)
 
-**Bumper Offset Y**  Distance of the center of the bumpers from the center of the robot along the Y axis (Positive values: bumper is left of robot center)
+**Bumper Offset Y**:  Distance of the center of the bumpers from the center of the robot along the Y axis (Positive values: bumper is left of robot center)
 
 
 # Auto Builder Parameters        
