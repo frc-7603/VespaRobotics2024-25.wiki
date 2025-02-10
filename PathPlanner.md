@@ -14,6 +14,13 @@ Mass of robot. Max 150kg.
 
 Can be calculated via a cad software.
 
+## Bumper Config
+Bumper Width: Width Of Robot's Bumper (in meters)
+Bumper Length: Length of Robot's Bumper (in meters
+Bumper Offset X: Distance of the center of the bumpers from the center of the robot along the X axis (Positive values: bumper is forward of robot center)
+Bumper Offset Y  Distance of the center of the bumpers from the center of the robot along the Y axis (Positive values: bumper is left of robot center)
+
+
 # Auto Builder Parameters        
 ```java
 Supplier<Pose2d> poseSupplier, 
