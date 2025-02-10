@@ -31,18 +31,22 @@ Can be calculated via a cad software.
 
 **True Max Drive Speed**: True maximum speed of the robot while driving under load (in m/s)
 
-
-
 # Auto Builder Parameters        
-```java
-Supplier<Pose2d> poseSupplier, 
-Consumer<Pose2d> resetPose, 
-Supplier<ChassisSpeeds> robotRelativeSpeedsSupplier, 
-Consumer<ChassisSpeeds> output, 
-PathFollowingController controller, 
-RobotConfig robotConfig, 
-BooleanSupplier shouldFlipPath, 
-Subsystem... driveRequirements
-```
+`Pose Supplier` (`Supplier<Pose2d>`, `poseSupplier`), Gives you an updated `Pose2d`
+
+`Reset Pose` (`Consumer<Pose2d>`, `resetPose`), Takes in the `Pose2d` and then resets it
+
+`Robot Relative Speed Supplier` (`Supplier<ChassisSpeeds>`, `robotRelativeSpeedsSupplier`), Gets the relative updated robot speed
+
+`Output` (`Consumer<ChassisSpeeds>`, `output`), Chassis speed outputs 
+
+`Controller` (`PathFollowingController`, `controller`), Object that controls the path follower
+
+`Robot Config` (`RobotConfig`, `robotConfig`), The robot configuration object
+
+`Should Flip Path` (`BooleanSupplier`, `shouldFlipPath`), Function that detects whether or not the path should be flipped 
+
+`Drive Requirements` (`Subsystem...`, `driveRequirements`), Array of drive requirements (all items are the same time)
+
 # More info
 Link to [PathPlanner](https://pathplanner.dev/robot-config.html)
