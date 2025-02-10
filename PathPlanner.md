@@ -23,7 +23,7 @@ Can be calculated via a cad software.
 
 **Bumper Offset Y**:  Distance of the center of the bumpers from the center of the robot along the Y axis (Positive values: bumper is left of robot center)
 
-##Module Config Options
+## Module Config Options
 
 **Wheel Radius**: Radius of the drive wheels (in meters). Can be measured or listed wherever it was purchased from.
 
