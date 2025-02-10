@@ -23,6 +23,15 @@ Can be calculated via a cad software.
 
 **Bumper Offset Y**:  Distance of the center of the bumpers from the center of the robot along the Y axis (Positive values: bumper is left of robot center)
 
+##Module Config Options
+
+**Wheel Radius**: Radius of the drive wheels (in meters). Can be measured or listed wherever it was purchased from.
+
+**Drive Gearing**: Gear reduction from the motor to the wheels. This value should be greater than 1 
+
+**True Max Drive Speed**: True maximum speed of the robot while driving under load (in m/s)
+
+
 
 # Auto Builder Parameters        
 ```java
