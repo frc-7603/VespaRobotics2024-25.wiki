@@ -7,7 +7,7 @@ This system uses `Bézier` curves for precise path shaping, with a `holonomic mo
 ![image](https://github.com/user-attachments/assets/0ac0b791-ba3c-406b-8228-90255c29f417)
 
 ## Robot Mass
-Mass of robot. Max 150kg.
+Mass of robot. Max `150 kg`.
 
 ## Robot MOI
 **MOI**: The moment of inertia is defined as the ratio of the net angular momentum of a system relative to its angular velocity around a principal axis. 
