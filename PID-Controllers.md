@@ -22,4 +22,10 @@ The "error" value is one of the most important variables in the PID controller, 
 
 ### Proportional Process
 
-The proportional process of the PID controllers is to control the system via the magnitude the set point value is from the process variable value. This is of course proportional (hence the name) on the error value, which means that the larger the error value, the stronger the response from the proportional process.
+The proportional process of the PID controllers is to control the system via the magnitude the set point value is from the process variable value. This is of course proportional (hence the name) on the error value, which means that the larger the error value, the stronger the response from the proportional process, and vice versa. That means it will slow down it's efforts as it approaches the target.
+
+The main problem with the proportional process is that it work similar to an asymptote; it can never reach the exact target since it automatically slows itself down when the error value nears zero. This makes it impossible to run such a controller just off the Proportional Process. Luckily, the error correction doesn't rely just on the Proportional Process.
+
+## Integral Process
+
+The integral process of the PID controllers works alongside the Proportional process, and it's job is to reduce error over time.  
