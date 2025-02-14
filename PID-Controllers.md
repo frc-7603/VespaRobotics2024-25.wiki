@@ -36,7 +36,13 @@ However, the weakness of the integral process is it's ability to overshoot the t
 
 The main goal of the derivative process is to ensure that the integral process doesn't overshoot. It instead has a "dampening" effect on the strength of the integral process, by attempting to reduce the rate of error to zero. It does this by completely ignoring the magnitude of the error it must correct, and instead purely focuses on the rate of error. 
 
+# Working with code
 
+WPILIB does have functions that work with PID controllers, which we will be harnessing in our code. However, in order to do such things, we need to understand which functions do what, when they are useful, and why we use them.
+
+## Getting started
+
+(WIP)
 
 #### Sources
 
