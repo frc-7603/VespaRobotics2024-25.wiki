@@ -26,6 +26,18 @@ The proportional process of the PID controllers is to control the system via the
 
 The main problem with the proportional process is that it work similar to an asymptote; it can never reach the exact target since it automatically slows itself down when the error value nears zero. This makes it impossible to run such a controller just off the Proportional Process. Luckily, the error correction doesn't rely just on the Proportional Process.
 
-## Integral Process
+### Integral Process
 
-The integral process of the PID controllers works alongside the Proportional process, and it's job is to reduce error over time.  
+The integral process of the PID controllers works alongside the Proportional process, and it's job is to reduce error over time. Instead of making the error correction strength proportional to the error value, the integral process considers the sum of all error values, and the time it has been since the error correction first started. This helps solve the asymptote problem as the error correction strength.
+
+However, the weakness of the integral process is it's ability to overshoot the target value of zero. Occasionally, the equation will produce a value that is more than needed, and in turn over increases the value to the point where it is less than zero, not ideal. This is why these 2 do not just work, and instead we need the Derivative.
+
+### Derivative Process
+
+The main goal of the derivative process is to ensure that the integral process doesn't overshoot. It instead has a "dampening" effect on the strength of the integral process, by attempting to reduce the rate of error to zero. It does this by completely ignoring the magnitude of the error it must correct, and instead purely focuses on the rate of error. 
+
+
+
+#### Sources
+
+##### [Wikipedia Article](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller#) 
