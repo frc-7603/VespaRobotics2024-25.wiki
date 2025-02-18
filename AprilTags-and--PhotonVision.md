@@ -40,22 +40,24 @@ We can determine the correct position:
 
 ### How It Works: (Short Summary)
 1. The system captures images using a camera.
-2. The detection algorithm searches for the square shape of AprilTags, decodes the binary ID, and computes the 3D pose 1. 
+2. The detection algorithm searches for the square shape of AprilTags, decodes the binary ID, and computes the 3D pose
 3. based on the known tag size and camera parameters.
 
 # PhotonVision
 
-PhotonVision is free, fast, easy-to-use vision processing solution for the FIRSTRobotics Competition. PhotonVision is designed to get vision working on your robot quickly and PhotonVision has multi-camera support.
+PhotonVision is free, fast, easy-to-use vision processing solution for the FIRST Robotics Competition. PhotonVision is designed to get vision working on your robot quickly and PhotonVision has multi-camera support. 
 
 ## Installing PhotonLib
 Click on the WPI icon in your VS Code window (WPILib's VSCode) or hit Ctrl+Shift+P (Cmd+Shift+P on macOS) to bring up the command palette. Type, “Manage Vendor Libraries” and select the “WPILib: Manage Vendor Libraries” option. Then, select the “Install new library (online)” option.
 
 Paste the following URL into the box that pops up:
 
+```java
 https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json
+```
 
 ## Hardware
-Here at VespaRobotics we have the hardware to run PhotonVision being Raspberry Pi 4 and a webcam. (We would like to upgrade to a Raspberry Pi 5)
+Here at VespaRobotics we have the hardware to run PhotonVision being Raspberry Pi 5 and a HD webcam.
 
 ## What is a PhotonCamera?
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
