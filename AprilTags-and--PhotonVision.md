@@ -58,6 +58,8 @@ https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-js
 
 ## Hardware
 Here at VespaRobotics we have the hardware to run PhotonVision being Raspberry Pi 5 and a HD webcam.
+Wire the PI into an aux port on the FRC radio
+Dont use PoE just plug the usb C in its easier
 
 ## What is a PhotonCamera?
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
