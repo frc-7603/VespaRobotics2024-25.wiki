@@ -117,17 +117,19 @@ PhotonTrackedTarget bestTarget = allResults.getBestTargets();
 
 Call any of these methods on the target object (copied directly from the "getting target data" documentation):
 
-* double getYaw()/GetYaw(): The yaw of the target in degrees (positive right).
+* `double getYaw()/GetYaw()`: The yaw of the target in degrees (positive right).
 
-* double getPitch()/GetPitch(): The pitch of the target in degrees (positive up).
+* `double getPitch()/GetPitch()`: The pitch of the target in degrees (positive up).
 
-* double getArea()/GetArea(): The area (how much of the camera feed the bounding box takes up) as a percent (0-100).
+* `double getArea()/GetArea()`: The area (how much of the camera feed the bounding box takes up) as a percent (0-100).
 
-* double getSkew()/GetSkew(): The skew of the target in degrees (counter-clockwise positive).
+* `double getSkew()/GetSkew()`: The skew of the target in degrees (counter-clockwise positive).
 
-* double[] getCorners()/GetCorners(): The 4 corners of the minimum bounding box rectangle.
+* `double[] getCorners()/GetCorners()`: The 4 corners of the minimum bounding box rectangle.
 
-* Transform2d getCameraToTarget()/GetCameraToTarget(): The camera to target transform. 
+* `Transform2d getCameraToTarget()/GetCameraToTarget()`: The camera to target transform. 
+
+* `int getFiducialId()`: Get the ID of the AprilTag. 
 
 # Raspberry Pi Installation
 To run and use PhotonVision on a Raspberry Pi, follow these steps.
@@ -155,7 +157,7 @@ Link to [Photon Vision GitHub](https://github.com/PhotonVision/photonvision/rele
 
 # Other OS
 
-In theory, it is possible to run it on a conventional Linux computer as well. Currently, there is testing done to try to get it working on a normal computer. Currently, it runs on a normal computer, but camera does not work currently.
+In theory, it is possible to run it on a conventional Linux computer as well. Currently, it runs on a normal computer (laptop), but camera does not work. It may be possible to use a USB camera on a conventional Linux computer.
 
 ## Camera Tuning / Input
 PhotonVision’s “Input” tab contains settings that affect the image captured by the currently selected camera. This includes camera exposure and brightness, as well as resolution.
