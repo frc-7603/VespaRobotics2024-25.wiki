@@ -12,7 +12,7 @@ For example, a subsystem would be used for:
 * The swerve drive base
 * The elevator 
 * Game piece pickup
-* April Tag reader
+* Vision Subsystem
 
 Subsystems can have a `periodic` method and a default command that are called by the `CommandScheduler`.
 
