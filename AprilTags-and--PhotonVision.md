@@ -186,6 +186,55 @@ When a camera that is being used for PhotonVision hasn't been used for a bit, it
 
 - Avoid having targets that are parallel to the lens of the camera / straight on towards the camera as much as possible. You want angles and variations within your calibration images.
 
+# Colored Shape Detection in Photon Vision
+
+## Overview
+Colored Shape detection in Photon Vision allows teams to identify and track specific colored shapes using computer vision techniques. This feature is important for detecting objects of interest accurately is essential for automation and navigation. 
+
+## Reflective & Colored Thresholding
+Photon Vision enables both reflective thresholding (for retroreflective tape) and colored thresholding (for distinct-colored targets). This is done using:
+
+* HSV (Hue, Saturation, Value) filtering to isolate specific colors
+
+* Intensity adjustments for reflective surfaces
+
+* Dynamic range tuning to adapt to different lighting conditions
+
+## Contour Filtering and Grouping
+
+After thresholding, Photon Vision extracts contours that match the specified color and shape. Contour filtering helps remove noise and unwanted artifacts by:
+
+* Setting size constraints on detected contours
+
+* Eliminating contours with irregular aspect ratios
+
+* Grouping similar contours together to form larger objects
+
+## Shape Detection and Classification
+
+The system analyzes contours to determine if they match predefined shapes (e.g., rectangles, circles, or custom polygons). By applying edge detection and geometric analysis, Photon Vision can classify shapes efficiently.
+
+## 3D Tuning for Depth Estimation
+
+For advanced applications, Photon Vision supports 3D tuning, which enhances object detection by:
+
+* Using camera calibration data to determine real-world dimensions
+
+* Providing depth information based on known target sizes
+
+* Allowing pose estimation for precise robot positioning
+
+## Implementation Steps
+
+* Calibrate the Camera – Ensure the camera is calibrated for accurate color detection.
+
+* Set Color Thresholds – Use the HSV tuning tool to isolate target colors.
+
+* Enable Contour Filtering – Adjust parameters to remove noise and unwanted objects.
+
+* Define Shape Parameters – Specify shape constraints for detection.
+
+* Enable 3D Processing (if needed) – Activate depth estimation for accurate tracking.
 
 # Summary of AprilTags and PhotonVision 
 
