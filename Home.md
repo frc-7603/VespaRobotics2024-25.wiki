@@ -2,8 +2,6 @@
 
 This wiki will be home to all guides and information that we have researched. Anyone is able to edit the wiki, and you can include whatever you want in order to contribute! 
 
-
-
 ## Rules and Regulations:
 
 * Keep everything professional. I know we are a high school team, but as Mrs. Montanari said, we are in fact representing BHSS. This doesn't mean you have to be stone cold though, add a little bit of a personal touch.
@@ -14,4 +12,7 @@ This wiki will be home to all guides and information that we have researched. An
 * Don't add anything hateful. Of course, if it's a joke between friends it's fine (if you have an issue take it up with me in person), but if something is clearly being mean to someone I will remove it.
 * Don't edit this homepage without explicit permission from me or another admin. 
 
+<!-- Haha no, Micos w4z h3r3 -->
+
 Failure to comply with rules (after multiple warnings in person dw) will result in temporary "Read Only" access, to the wiki.
+
