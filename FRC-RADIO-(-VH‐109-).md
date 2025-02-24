@@ -29,7 +29,21 @@ We dont want PoE because it heats the radio a lot and we dont use it at all
 
 ![aux 1 and 2](https://frc-radio.vivid-hosting.net/~gitbook/image?url=https%3A%2F%2F4239402461-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FzaDthb1gXvbj84qIfOUE%252Fuploads%252FgOKoe4kvqPdtSL6hUNog%252Fimage.png%3Falt%3Dmedia%26token%3D11b95ae1-b3bd-4df0-a5d8-39cd52a5e7f8&width=768&dpr=1&quality=100&sign=1b316651&sv=2)
 
+We are using just the dc power (12v connector) and the RoboRIO 2 plugged into the Aux 2 port.
+
+This is because the RIO will try to send power to the radio and make it really hot, Note: power isnt consistent enough to use from just the RIO and why were using the DC input instead of the PoE
+
+* _**USE 12v**_
+* _**AUX 2 <- RIO**_
+
 ![front of radio](https://manuals.plus/wp-content/uploads/2024/03/Vivid-Hosting-VH-109-FRC-Radio-fig-4.png)
+
+In the back of the radio, the DS port is the one that will be connecting to the PC running driverstation etc.
+
+The Aux 1 port will be used to connect the PI.
+
+* _**AUX 1 <- RaspberryPI**_
+* _**DS <- PC**_
 
 ![back of radio](https://manuals.plus/wp-content/uploads/2024/03/Vivid-Hosting-VH-109-FRC-Radio-fig-3.png?ezimgfmt=rs:368x209/rscb1/ng:webp/ngcb1)
 
