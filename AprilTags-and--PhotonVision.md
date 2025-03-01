@@ -186,55 +186,50 @@ When a camera that is being used for PhotonVision hasn't been used for a bit, it
 
 - Avoid having targets that are parallel to the lens of the camera / straight on towards the camera as much as possible. You want angles and variations within your calibration images.
 
-# Colored Shape Detection in Photon Vision
+# PhotonVision Colour & Shape Recognition
 
-## Overview
-Colored Shape detection in Photon Vision allows teams to identify and track specific colored shapes using computer vision techniques. This feature is important for detecting objects of interest accurately is essential for automation and navigation. 
+PhotonVision is capable of recognizing both shapes and colours.
 
-## Reflective & Colored Thresholding
-Photon Vision enables both reflective thresholding (for retroreflective tape) and colored thresholding (for distinct-colored targets). This is done using:
+# Setting up PhotonVision with shapes and colors
 
-* HSV (Hue, Saturation, Value) filtering to isolate specific colors
+## Contours tab
+<img width="1132" alt="Contours Tab" src="https://github.com/user-attachments/assets/0483b796-a915-48d8-a0bb-1a51def89164" />
 
-* Intensity adjustments for reflective surfaces
+`Target Orientation`: `Landscape` (Others may work; not tested)
 
-* Dynamic range tuning to adapt to different lighting conditions
+`Target Sort` (`0-4000`): Changes the order in which targets are sorted
 
-## Contour Filtering and Grouping
+`Area` (`0-100`): The Minimum/Maximum `area` of the given `shape`
 
-After thresholding, Photon Vision extracts contours that match the specified color and shape. Contour filtering helps remove noise and unwanted artifacts by:
+`Fullness` (`0-66`): The required `fullness` of the shape (the threshold of how full the shape needs to be to be considered a shape)
 
-* Setting size constraints on detected contours
+`Speckle Rejection` (`4`): How many `speckles` should be rejected
 
-* Eliminating contours with irregular aspect ratios
+`Target Shape` (`Circle`): The `shape` that needs to be detected
 
-* Grouping similar contours together to form larger objects
+`Circle match distance` (`5`): How close the centroid of a contour must be to the center of the circle in order for them to be matched
 
-## Shape Detection and Classification
+`Max Canny Threshold` (`90`): Sets the amount of change between pixels needed to be considered an `edge`
 
-The system analyzes contours to determine if they match predefined shapes (e.g., rectangles, circles, or custom polygons). By applying edge detection and geometric analysis, Photon Vision can classify shapes efficiently.
+`Shape Accuracy` (`10`): How accurate a `target` must be in order to be detected as a `shape`
 
-## 3D Tuning for Depth Estimation
+`Radius` (`100`): Percentage of the frame that the `radius` of the circle represents
 
-For advanced applications, Photon Vision supports 3D tuning, which enhances object detection by:
+## Threshold Tab
 
-* Using camera calibration data to determine real-world dimensions
+<img width="1140" alt="Threshold Tab" src="https://github.com/user-attachments/assets/86f16348-9ef6-4f53-b893-a2ac0b871732" />
 
-* Providing depth information based on known target sizes
+`Hue` (`58-91`, `Green to Light Blue`): The range the `hue` must be in order to be detected
 
-* Allowing pose estimation for precise robot positioning
+`Saturation` (`133-255`): The range the `saturation` must be in order to be detected
 
-## Implementation Steps
+`Value` (`32-207`): The `darkness` value range of the `color` needs to be in order to be detected
 
-* Calibrate the Camera – Ensure the camera is calibrated for accurate color detection.
+`Invert Hue` (`False`): Inverts hue
 
-* Set Color Thresholds – Use the HSV tuning tool to isolate target colors.
+## Targets
 
-* Enable Contour Filtering – Adjust parameters to remove noise and unwanted objects.
-
-* Define Shape Parameters – Specify shape constraints for detection.
-
-* Enable 3D Processing (if needed) – Activate depth estimation for accurate tracking.
+<img width="1439" alt="Targets Tab" src="https://github.com/user-attachments/assets/30743f06-a30e-4ffc-8703-64e8fe887c3a" />
 
 ## API
 
