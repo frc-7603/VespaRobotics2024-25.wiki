@@ -14,7 +14,7 @@
 * Suitable for PI, RIO, camera, switch, etc.
 * Speed: 10/100 Mbps
 
-**DS Port:**
+**DS Port:** (Driver Station)
 * For switch, laptop, etc.
 * Speed: 10/100/1000 Mbps
 
@@ -48,7 +48,7 @@ The Aux 1 port will be used to connect the PI.
 ![back of radio](https://manuals.plus/wp-content/uploads/2024/03/Vivid-Hosting-VH-109-FRC-Radio-fig-3.png?ezimgfmt=rs:368x209/rscb1/ng:webp/ngcb1)
 
 # Connecting to your PC
-Use the **DS** port to connect to your pc.
+Use the **DS** (Driver Station) port to connect to your pc.
 
 Can be used as a hard wire or to config the radio
 
