@@ -55,6 +55,13 @@ Can be used as a hard wire or to config the radio
 # Radio config and management
 The VH-109 device is also pre-programmed with a failsafe/management IP address in the 192.168.69.0/24 subnet to reach the management IP of the VH-109 radio.
 
+Try:
+* http://192.168.69.0/
+* http://192.168.69.1/
+* http://10.0.1.1/
+* http://10.76.03.1/
+* http://10.76.03.4/
+
 Radios running firmware >1.1.0 (released 02/04/2024) include an mDNS responder. The radio can also be reached at http://radio.local/
 
 ![radio setup example](https://frc-radio.vivid-hosting.net/~gitbook/image?url=https%3A%2F%2F4239402461-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FzaDthb1gXvbj84qIfOUE%252Fuploads%252FXV3JYGusi9QaRiHww43l%252Fimage.png%3Falt%3Dmedia%26token%3Db8ccca59-b9f2-48f1-87a9-8c63757b887e&width=768&dpr=1&quality=100&sign=429eb26d&sv=2)
