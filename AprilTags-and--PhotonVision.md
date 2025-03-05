@@ -1,4 +1,4 @@
-#April Tags
+# April Tags
 
 "AprilTags are a system of visual tags developed by researchers at the University of Michigan to provide low overhead, high accuracy localization for many different applications."
 
