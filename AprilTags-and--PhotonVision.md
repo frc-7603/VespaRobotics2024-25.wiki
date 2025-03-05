@@ -1,16 +1,19 @@
+#April Tags
+
 "AprilTags are a system of visual tags developed by researchers at the University of Michigan to provide low overhead, high accuracy localization for many different applications."
 
 AprilTags are useful for helping the robot know where it on the field, so it can align itself to the wanted position.
 
 "AprilTags are similar to QR Codes, in that they are a type of two-dimensional bar code. However, they are designed to encode far smaller data payloads (between 4 and 12 bits), allowing them to be detected more robustly and from longer ranges. Further, they are designed for high localization accuracy— you can compute the precise 3D position of the AprilTag with respect to the camera."
 
-Inside Vespa Robotics, we would use 3D tracking, instead of 2D, according to the AprilTags lesson we had.
+Inside Vespa Robotics, we would use 3D tracking, instead of 2D, according to the AprilTags lesson we had. 
+Using 2D Tracking on the Photon Vision Dashboard will show the April tag number.
 
 AprilTags have been in development since 2011, and have been refined over the years to increase the robustness and speed of detection.
 
 Additional information about the tag system [can be found on their website](https://april.eecs.umich.edu/software/apriltag).
 
-### Don't Want to read my 6 page Wiki on Photon Vision? Read the summary at the bottom. (Under Summary of AprilTags and PhotonVision)
+### Summary of AprilTags and PhotonVision at the bottom of the page.
 
 # 3D Alignment
 
@@ -59,21 +62,36 @@ https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-js
 ## Hardware
 Here at VespaRobotics we have the hardware to run PhotonVision being Raspberry Pi 5 and a HD webcam.
 Wire the PI into an aux port on the FRC radio
-Dont use PoE just plug the usb C in its easier
+Do not use PoE just plug the usb C in its easier
+(It is possible to used the GPIO board pins to power the Pi.)
 
 ## What is a PhotonCamera?
 `PhotonCamera` is a class in PhotonLib that allows the users to interact with one camera that is connected to robot that is running PhotonVision. Through this class, users can retrieve yaw, pitch, roll, robot-relative pose, latency, and other information.
 [more info](https://docs.photonvision.org/en/latest/docs/programming/photonlib/getting-target-data.html)
+
 ### Instantiating
 
 To create a PhotonCamera instance, instantiate it like with any other class:
 
 ```java
-PhotonCamera camera = new PhotonCamera("photonvision");
+camera = new PhotonCamera("photonvision");
 ```
 
 ```java
-camera = new PhotonCamera("photonvision");
+camera = new PhotonCamera("FHD_Camera");
+```
+This is the current Instantiating Camera code for the HD Camera.
+
+```java
+@Override
+    public void robotInit() {
+        // Initialize PhotonCamera
+        camera = new PhotonCamera("FHD_Camera");
+        
+        // Start camera streaming (optional for visualization)
+        UsbCamera usbCamera = CameraServer.startAutomaticCapture();
+        usbCamera.setResolution(352, 288);
+    }
 ```
 
 ## About Pipelines
@@ -94,7 +112,7 @@ A pipeline result is simply just an object which contains aspects about all Apri
 To get the latest result (what targets the camera detects at the time of the method being executed), simply use the .getLatestResult() method on the camera.
 
 ```java
-PhotonPipelineResult allResults = camera.getLatestResult();
+PhotonPipelineResult result = camera.getLatestResult();
 ```
 
 ## Getting targets
@@ -136,7 +154,7 @@ To run and use PhotonVision on a Raspberry Pi, follow these steps.
 
 ## Prerequisites
 ### Hardware
- - Raspberry Pi (3 or 4, or later recommended for better performance)
+ - Raspberry Pi (3 or 5, or later recommended for better performance)
  - Access to a monitor, keyboard, and mouse (For testing)
 ### Software
  - [PhotonVision](https://docs.photonvision.org/en/v2025.0.0-beta-1/docs/installation/sw_install/raspberry-pi.html) installation image or jar file (The image is on the Photon Vision GitHub (Make sure you download the image that ends in ‘-RaspberryPi.xz’.)
@@ -300,7 +318,7 @@ Setting the LED mode to -1 (default) when multiple cameras are connected may res
 
 **Getting Started with PhotonVision**  
 1. Install PhotonLib via VS Code (WPILib).  
-2. Use Raspberry Pi 4 or later for best performance.  
+2. Use Raspberry Pi 5 
 3. Access the PhotonVision web dashboard via `http://photonvision.local:5800`.  
 
 **Pipeline Features**  
