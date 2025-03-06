@@ -58,3 +58,4 @@ Can be calculated via a cad software.
 
 # More info
 Link to [PathPlanner](https://pathplanner.dev/robot-config.html)
+Link to [PathPlanner GitHub](https://github.com/mjansen4857/pathplanner)
