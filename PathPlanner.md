@@ -60,3 +60,5 @@ Can be calculated via a cad software.
 Link to [PathPlanner](https://pathplanner.dev/robot-config.html)
 
 Link to [PathPlanner GitHub](https://github.com/mjansen4857/pathplanner)
+
+Link to [Path and Photon vision](https://www.chiefdelphi.com/t/photonvision-swerveposeestimator-produces-wrong-pose/430906)
