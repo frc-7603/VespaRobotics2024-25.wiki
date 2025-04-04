@@ -301,11 +301,22 @@ These entries are global, meaning that they should be called on the main PhotonV
 ### Warning:
 Setting the LED mode to -1 (default) when multiple cameras are connected may result in unexpected behavior. This is a known limitation of PhotonVision. Single camera operation should work without issue.
 
-# Setting the Pipeline Index
+# Pipeline
+## Setting the Pipeline Index
 You can use the `setPipelineIndex()/SetPipelineIndex()` (Java and C++ respectively) to dynamically change the vision pipeline from your robot program.
 
-``// Change pipeline to 2
-camera.setPipelineIndex(2);``
+```java
+// Change pipeline to 2
+camera.setPipelineIndex(2);
+```
+
+## Getting the Pipeline Latency
+You can also get the pipeline latency from a pipeline result using the `getLatencyMillis()/GetLatency()` (Java and C++ respectively) methods on a PhotonPipelineResult.
+
+```java
+// Get the pipeline latency.
+double latencySeconds = result.getLatencyMillis() / 1000.0;
+```
 
 # Summary of AprilTags and PhotonVision 
 
