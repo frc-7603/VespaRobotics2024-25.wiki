@@ -301,6 +301,12 @@ These entries are global, meaning that they should be called on the main PhotonV
 ### Warning:
 Setting the LED mode to -1 (default) when multiple cameras are connected may result in unexpected behavior. This is a known limitation of PhotonVision. Single camera operation should work without issue.
 
+# Setting the Pipeline Index
+You can use the `setPipelineIndex()/SetPipelineIndex()` (Java and C++ respectively) to dynamically change the vision pipeline from your robot program.
+
+``// Change pipeline to 2
+camera.setPipelineIndex(2);``
+
 # Summary of AprilTags and PhotonVision 
 
 **AprilTags Overview**  
